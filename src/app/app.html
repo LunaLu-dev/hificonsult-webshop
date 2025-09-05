@@ -1,15 +1,15 @@
 <p class="top-bar">
   <a href="tel:+46706027075">Tel: +46 (0) 70 602 70 75 </a>   |
-  <a href="mailto:hello@hificonsult.se">Mail: hello&#64;hificonsult.se</a>   |
+  <a href="mailto:hej@hificonsult.se">Mail: hej&#64;hificonsult.se</a>   |
   <a href="https://maps.app.goo.gl/Nm5vDiinS8V6fNHh9">Karta: Sancta Birgittagatan 5 702 14 Örebro</a>
 </p>
 <div class="main-logo">
   <img src="/HiFi%20Consult%20Logo.svg" alt="Hificonsult">
 </div>
 <div class="nav-bar">
-  <a href="/">Hem</a>
-  <a href="/about">Om oss</a>
-  <a href="/contact">Kontakt</a>
+  <div class="nav-bar-item-container"><a href="/">Hem</a></div>
+  <div class="nav-bar-item-container"><a href="/">Om oss</a></div>
+  <div class="nav-bar-item-container"><a href="/">Kontakt</a></div>
 </div>
 
 <app-home-page></app-home-page>
@@ -18,5 +18,30 @@
 <router-outlet />
 
 <div class="footer">
-  <h1>Hificonsult AB 2025</h1>
+  <div class="footer-column">
+    <h5>Kontakta Oss</h5>
+    <hr>
+    <h5>HI-FI Consult AB</h5>
+    <a href="tel:+46706027075"><h5><i class="fa-solid fa-phone"></i> +46 70 602 70 75</h5></a>
+    <a href="mailto:hej@hificonsult.se"><h5><i class="fa-solid fa-envelope"></i> hej&#64;hificonsult.se</h5></a>
+    <a href="https://maps.app.goo.gl/Nm5vDiinS8V6fNHh9"><h5><i class="fa-solid fa-location-dot"></i> Sancta Birgittagatan 5<br>‎ ‎ ‎ ‎ ‎ ‎ 702 14 Örebro</h5></a>
+  </div>
+  <div class="footer-column">
+    <h5>Om Oss</h5>
+    <hr>
+    <a><h5>Vår Ide</h5></a>
+    <a><h5>Bank & Sånt</h5></a>
+    <a><h5>Miljö</h5></a>
+    <a><h5>Örebro</h5></a>
+    <a><h5>Hembesök</h5></a>
+    <a><h5>Historia</h5></a>
+
+  </div>
+  <div class="footer-column">
+    <h5>Följ Oss</h5>
+    <hr>
+    <a href="https://www.facebook.com/hificonsult"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="https://www.facebook.com/hificonsult"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.youtube.com/@hificonsult-sladd"><i class="fa-brands fa-youtube"></i></a>
+  </div>
 </div>

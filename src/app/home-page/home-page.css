@@ -1,22 +1,4 @@
-.img-carousell-container{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: 10px;
-  margin-left: 5%;
-  margin-right: 5%;
-}
-.img-carousell > img{
-  width: 100%;
-  padding: 5%;
-}
-
-.img-carousell{
-  padding: 10px;
-}
-
-
-.img-pro-cat-container{
+.columns-container{
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -25,11 +7,11 @@
   margin-right: 5%;
 }
 
-.img-pro-cat > img{
+.columns > img{
   width: 100%;
   padding: 5%;
 }
 
-.img-pro-cat{
+.columns{
   padding: 10px;
 }
