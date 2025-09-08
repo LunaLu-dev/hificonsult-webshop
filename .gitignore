@@ -40,3 +40,15 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+#secrets
+/src/environments/*
+
+#firebase
+.firebase
+.firebaserc
+firebase.json
+firestore.indexes.json
+firestore.rules
+
+/src/environments/
