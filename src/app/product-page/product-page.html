@@ -1,1 +1,15 @@
-<p></p>
+<div class="columns-container">
+  <div class="columns"></div>
+  <div class="columns"><img ngSrc="{{ProImage}}" alt="{{ProTitle}}" width="500" height="500"></div>
+
+  <div class="columns" style="width: 25%">
+    <h1>{{ProTitle}}</h1>
+    <h5>{{ProDescription}}</h5>
+    <div id="addtocart" (click)="addToCart()" class="add-to-cart-btn">Buy Now - {{ProPrice}} kr</div>
+  </div>
+  <div class="columns"></div>
+</div>
+
+
+
+

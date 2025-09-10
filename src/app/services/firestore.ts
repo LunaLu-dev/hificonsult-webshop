@@ -6,10 +6,9 @@ import { Observable } from 'rxjs';
 export interface Table {
   id?: string;
   price: number;
-  currency: string;
   title: string;
   description: string;
-  author: string;
+  imageUrl: string;
 }
 
 @Injectable({ providedIn: 'root' })

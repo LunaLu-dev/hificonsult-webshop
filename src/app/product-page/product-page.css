@@ -1,0 +1,11 @@
+.add-to-cart-btn{
+  width: 450px;
+  height: 50px;
+  align-content: center;
+  text-align: center;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 5px;
+  cursor: pointer;
+  user-select: none;
+}
