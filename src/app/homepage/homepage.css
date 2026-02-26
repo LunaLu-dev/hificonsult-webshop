@@ -1,0 +1,23 @@
+/* Lock the viewport size deterministically */
+c-carousel {
+  width: 638px;     /* or 100% if you want responsive, but fixed width is best for debugging */
+  max-width: 100%;
+}
+
+c-carousel-inner {
+  aspect-ratio: 638 / 480; /* keeps a stable box while resizing */
+  overflow: hidden;
+}
+
+/* Make slides fill the viewport box */
+c-carousel-item {
+  height: 100%;
+}
+
+/* Image always fits the same box; no reflow */
+c-carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* or cover */
+  display: block;
+}

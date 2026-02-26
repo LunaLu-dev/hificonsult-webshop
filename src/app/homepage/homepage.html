@@ -1,41 +1,77 @@
 <div class="columns-container">
 
   <div class="columns">
-    <img ngSrc="/img-carrusel-01/Butikslideapr-25.jpg" alt="Hificonsult" height="480" width="638">
+    <c-carousel [interval]="3000">
+      <c-carousel-inner>
+        @for (slide of slides; track slide.src) {
+          <c-carousel-item>
+            <img
+              [src]="slide.src"
+              alt="{{slide.title}}"
+              width="638px"
+              height="480px"
+              class="d-block w-100"
+              loading="lazy"
+            />
+          </c-carousel-item>
+        }
+      </c-carousel-inner>
+      <c-carousel-control [routerLink] caption="Previous" direction="prev"/>
+      <c-carousel-control [routerLink] caption="Next" direction="next"/>
+    </c-carousel>
   </div>
   <div class="columns">
-    <img ngSrc="/img-carrusel-01/Butikslideapr-25.jpg" alt="Hificonsult" height="480" width="638">
+    <img ngSrc="/assets/slide-01/1-0.jpg" alt="Hificonsult" height="480" width="638">
   </div>
   <div class="columns">
-    <img ngSrc="/img-carrusel-01/Butikslideapr-25.jpg" alt="Hificonsult" height="480" width="638">
+    <c-carousel [interval]="3000">
+      <c-carousel-inner>
+        @for (slide of slides; track slide.src) {
+          <c-carousel-item>
+            <img
+              [src]="slide.src1"
+              alt="{{slide.title}}"
+              width="638px"
+              height="480px"
+              class="d-block w-100"
+              loading="lazy"
+            />
+          </c-carousel-item>
+        }
+      </c-carousel-inner>
+      <c-carousel-control [routerLink] caption="Previous" direction="prev"/>
+      <c-carousel-control [routerLink] caption="Next" direction="next"/>
+    </c-carousel>
   </div>
 
 </div>
+
+
 <hr>
 <div class="columns-container">
   <a>
     <div class="columns">
-      <img src="/products-categories/Electronics_v4.png" alt="Electronics">
+      <img src="/products-categories/elektronik-web.jpg" alt="Electronics">
     </div>
   </a>
   <a>
     <div class="columns">
-      <img src="/products-categories/Speaker_v2.png" alt="Speakers">
+      <img src="/products-categories/Hogtalare-web.jpg" alt="Speakers">
     </div>
   </a>
   <a>
     <div class="columns">
-      <img src="/products-categories/Vinyl_v2.png" alt="Vinyl">
+      <img src="/products-categories/VINYL-web.jpg" alt="Vinyl">
     </div>
   </a>
   <a>
     <div class="columns">
-      <img src="/products-categories/cables_v2.png" alt="Cabals">
+      <img src="/products-categories/KABLAR-web.jpg" alt="Cabals">
     </div>
   </a>
   <a>
     <div class="columns">
-      <img src="/products-categories/Acoustic.png" alt="Acoustics">
+      <img src="/products-categories/AKUSTIK-web.jpg" alt="Acoustics">
     </div>
   </a>
 </div>

@@ -1,5 +1,7 @@
 .top-bar{
   font-size: 12px;
+  padding-top: 20px;
+  padding-left: 10px;
 }
 .top-bar > a{
   margin: 10px;
