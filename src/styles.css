@@ -1,1 +1,44 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --primary-link-color: #595858;
+  --primary-link-selected-color: #000;
+  --primary-text-color: #333;
+}
+
+*{
+  font-family: "Roboto", sans-serif;
+}
+
+
+body{
+  overflow-x: hidden;
+
+}
+a{
+  text-decoration: none;
+  color: var(--primary-link-color);
+}
+a:hover{
+  color: var(--primary-link-selected-color);
+  cursor: pointer;
+}
+
+.columns-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+.columns > img{
+  width: 100%;
+  padding: 5%;
+}
+
+.columns{
+  padding: 10px;
+}
